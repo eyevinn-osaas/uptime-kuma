@@ -69,6 +69,12 @@ export default {
     components: {
         Confirm,
     },
+    props: {
+        calculatedHeight: {
+            type: Number,
+            default: 0,
+        },
+    },
     data() {
         return {
             selectedStatusSlug: "",
@@ -108,6 +114,7 @@ export default {
 </script>
 
 <style lang="scss" scoped>
+/* eslint-disable vue-scoped-css/no-unused-selector -- classes come from parents or dynamic bindings */
 @import "../assets/vars.scss";
 
 .item {

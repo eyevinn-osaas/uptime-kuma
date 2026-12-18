@@ -288,7 +288,7 @@ export default {
             if (!this.monitor.id || !this.badge.type) {
                 return;
             }
-            let badgeURL = this.$root.baseURL + "/api/badge/" + this.monitor.id + "/" + this.badge.type;
+            let badgeURL = new URL(this.$root.baseURL).origin + "/api/badge/" + this.monitor.id + "/" + this.badge.type;
 
             let parameterList = {};
 
@@ -345,6 +345,7 @@ export default {
 </script>
 
 <style lang="scss" scoped>
+/* eslint-disable vue-scoped-css/no-unused-selector -- classes come from parents or dynamic bindings */
 @import "../assets/vars.scss";
 
 .dark {

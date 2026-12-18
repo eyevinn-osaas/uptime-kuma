@@ -806,7 +806,7 @@ export default {
          * @returns {void}
          */
         submit() {
-            // While unusual, not requiring montiors can allow showing on status pages if a "currently unmonitored" service goes down
+            // While unusual, not requiring monitors can allow showing on status pages if a "currently unmonitored" service goes down
             if (!this.hasMonitors && this.hasStatusPages) {
                 this.$refs.confirmNoMonitors.show();
                 return;
@@ -906,6 +906,7 @@ export default {
 </script>
 
 <style lang="scss" scoped>
+/* eslint-disable vue-scoped-css/no-unused-selector -- classes come from parents or dynamic bindings */
 textarea {
     min-height: 150px;
 }
